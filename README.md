@@ -14,7 +14,7 @@
 
 - 🌱 Studentessa presso **42 Roma Elis** (project-based learning: C/C++, Linux, debugging, gestione memoria e processi, algoritmi)
 
-- 🎓 Certificazione **Full Stack Web Developer** presso **EPICODE** (87/100)
+- 🎓 Certificazione **Full Stack Web Developer** presso **EPICODE** 
   
 - 🛠️ **Stack:** C / C++ · Linux · Shell · Docker · JavaScript (ES6+) · React · Node.js · Express · HTML5 · CSS3 · API REST
   
